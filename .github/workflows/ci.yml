@@ -54,7 +54,7 @@ jobs:
       # pnpm/action-setup@v6 needs a version: it reads package.json "packageManager"
       # (e.g. "packageManager": "pnpm@9.x"). Ensure that field exists.
       - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 20
           cache: pnpm
@@ -96,7 +96,7 @@ jobs:
             libappindicator3-dev librsvg2-dev patchelf
 
       - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 20
           cache: pnpm
